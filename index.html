@@ -1,11 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Document</title>
 </head>
+
 <body>
     <h1>Colormania</h1>
+    
+    <div class="colors">
+        <div class="color-input">
+            <h2>Foreground color</h2>
+            <div id="fg_error" class="hidden"></div>
+            <input type="color" name="" id="fg_color" value="#ffffff">
+            <label for="fg_hex">Hex code:</label>
+            <input type="text" name="" id="fg_hex" value="#ffffff">
+        </div>
+        <div class="color-input">
+            <h2>Background color</h2>
+            <div id="bg_error" class="hidden"></div>
+            <input type="color" name="" id="bg_color" value="#000000">
+            <label for="bg_hex">Hex code:</label>
+            <input type="text" name="" id="bg_hex" value="#000000">
+        </div>
+    </div>
+    <div class="results">
+        <h2>Results</h2>
+        <div id="results_container">
+            <div id="contrast_ratio">Contrast ratio: --</div>
+            <div id="wcag_level">WCAG level: --</div>
+            <div id="aa_large" class="wcag_result">AA Large: --</div>
+            <div id="aa_normal" class="wcag_result">AA Normal: --</div>
+            <div id="aaa_large" class="wcag_result">AAA Large: --</div>
+            <div id="aaa_normal" class="wcag_result">AAA Normal: --</div>   
+    </div>
+
+
+    <script src="./script.js"></script>
 </body>
+
 </html>
